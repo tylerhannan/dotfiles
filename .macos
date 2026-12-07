@@ -94,6 +94,13 @@ defaults write com.apple.finder NewWindowTarget -string "PfAF"
 # Analog menu-bar clock.
 defaults write com.apple.menuextra.clock IsAnalog -bool true
 
+# Battery and Wi-Fi live in Control Center, not the menu bar (8 = Control Center only).
+# macOS 27 ignores NSStatusItemSpacing for its own icons, so fewer icons means fewer wide gaps.
+defaults -currentHost write com.apple.controlcenter Battery -int 8
+defaults -currentHost write com.apple.controlcenter WiFi -int 8
+defaults write com.apple.controlcenter "NSStatusItem VisibleCC Battery" -bool false
+defaults write com.apple.controlcenter "NSStatusItem VisibleCC WiFi" -bool false
+
 ###############################################################################
 # Sensible extras                                                             #
 #                                                                             #
@@ -151,7 +158,7 @@ defaults write NSGlobalDomain PMPrintingExpandedStateForPrint2 -bool true
 # Apply                                                                       #
 ###############################################################################
 
-for app in "Finder" "Dock" "SystemUIServer"; do
+for app in "Finder" "Dock" "SystemUIServer" "ControlCenter" "MenuBarAgent"; do
   killall "${app}" >/dev/null 2>&1 || true
 done
 
