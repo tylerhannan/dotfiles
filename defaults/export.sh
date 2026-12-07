@@ -29,11 +29,20 @@ NOISE = {
     "SUEnableAutomaticChecks", "SUHasLaunchedBefore", "SULastCheckTime",
     "SUUpdateGroupIdentifier", "SUSkippedVersion", "SUSendProfileInfo",
     "SUAutomaticallyUpdate",
+    # Thaw: runtime state tied to this machine's displays and running apps.
+    "KnownDisplays", "LastSettingsPane", "LastWhatsNewVersion",
+    "MenuBarConcealSnapshots", "MenuBarFailureLedgerVersion",
+    "MenuBarItemManager.positionStoreHygieneCandidates",
 }
+NOISE_PREFIXES = (
+    "NSWindow Frame ", "NSSplitView ", "NSNavPanel", "NSOSPLastRootDirectory",
+    "MenuBarItemManager.learned",
+)
 with open(path, "rb") as f:
     data = plistlib.load(f)
 for key in list(data):
-    if key in NOISE or key.startswith("NSWindow Frame "):
+    # Bookmarks are sandbox file references that only resolve on this machine.
+    if key in NOISE or key.startswith(NOISE_PREFIXES) or key.endswith("Bookmark"):
         del data[key]
 with open(path, "wb") as f:
     plistlib.dump(data, f, fmt=plistlib.FMT_XML)

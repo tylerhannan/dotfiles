@@ -146,7 +146,8 @@ cask "alfred"
 cask "keyboard-maestro"
 cask "karabiner-elements"
 cask "hyperkey"
-cask "jordanbaird-ice"
+# Thaw 3 is the macOS 27 line; the plain "thaw" cask is macOS 26 only.
+cask "thaw@beta"
 
 # Browsers
 cask "google-chrome"
