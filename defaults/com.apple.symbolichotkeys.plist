@@ -195,14 +195,14 @@
 		<key>33</key>
 		<dict>
 			<key>enabled</key>
-			<string>1</string>
+			<true/>
 			<key>value</key>
 			<dict>
 				<key>parameters</key>
 				<array>
-					<string>65535</string>
-					<string>125</string>
-					<string>10354688</string>
+					<integer>65535</integer>
+					<integer>125</integer>
+					<integer>10354688</integer>
 				</array>
 				<key>type</key>
 				<string>standard</string>
@@ -227,14 +227,14 @@
 		<key>35</key>
 		<dict>
 			<key>enabled</key>
-			<string>0</string>
+			<false/>
 			<key>value</key>
 			<dict>
 				<key>parameters</key>
 				<array>
-					<string>65535</string>
-					<string>125</string>
-					<string>8781824</string>
+					<integer>65535</integer>
+					<integer>125</integer>
+					<integer>8781824</integer>
 				</array>
 				<key>type</key>
 				<string>standard</string>

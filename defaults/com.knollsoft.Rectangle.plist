@@ -22,6 +22,8 @@
 		<key>modifierFlags</key>
 		<integer>1966080</integer>
 	</dict>
+	<key>bottomRightSixth</key>
+	<dict/>
 	<key>center</key>
 	<dict/>
 	<key>centerHalf</key>
@@ -37,7 +39,11 @@
 	<dict/>
 	<key>cycleSizesIsChanged</key>
 	<true/>
+	<key>firstFourth</key>
+	<dict/>
 	<key>firstThird</key>
+	<dict/>
+	<key>firstThreeFourths</key>
 	<dict/>
 	<key>firstTwoThirds</key>
 	<dict/>
@@ -61,7 +67,7 @@
 	<key>lastTwoThirds</key>
 	<dict/>
 	<key>lastVersion</key>
-	<string>111</string>
+	<string>112</string>
 	<key>launchOnLogin</key>
 	<true/>
 	<key>leftHalf</key>
@@ -79,6 +85,10 @@
 		<real>1966080.0</real>
 	</dict>
 	<key>maximizeHeight</key>
+	<dict/>
+	<key>moveDown</key>
+	<dict/>
+	<key>moveUp</key>
 	<dict/>
 	<key>nextDisplay</key>
 	<dict>
@@ -105,6 +115,8 @@
 		<key>modifierFlags</key>
 		<integer>1966080</integer>
 	</dict>
+	<key>secondFourth</key>
+	<dict/>
 	<key>selectedCycleSizes</key>
 	<integer>7</integer>
 	<key>smaller</key>
@@ -125,11 +137,17 @@
 		<key>modifierFlags</key>
 		<integer>786432</integer>
 	</dict>
+	<key>topCenterSixth</key>
+	<dict/>
 	<key>topHalf</key>
 	<dict/>
 	<key>topLeft</key>
 	<dict/>
+	<key>topLeftSixth</key>
+	<dict/>
 	<key>topRight</key>
+	<dict/>
+	<key>topRightSixth</key>
 	<dict/>
 	<key>unsnapRestore</key>
 	<integer>2</integer>
