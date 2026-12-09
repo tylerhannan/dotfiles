@@ -98,6 +98,8 @@ defaults write com.apple.menuextra.clock IsAnalog -bool true
 # macOS 27 ignores NSStatusItemSpacing for its own icons, so fewer icons means fewer wide gaps.
 defaults -currentHost write com.apple.controlcenter Battery -int 8
 defaults -currentHost write com.apple.controlcenter WiFi -int 8
+# Thaw can't hide the Weather item on macOS 27; the Notification Center widget covers it.
+defaults -currentHost write com.apple.controlcenter Weather -int 8
 defaults write com.apple.controlcenter "NSStatusItem VisibleCC Battery" -bool false
 defaults write com.apple.controlcenter "NSStatusItem VisibleCC WiFi" -bool false
 
