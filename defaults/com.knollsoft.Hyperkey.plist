@@ -12,8 +12,6 @@
 	<integer>1966080</integer>
 	<key>keyRemap</key>
 	<integer>1</integer>
-	<key>lastVersion</key>
-	<string>56</string>
 	<key>launchOnLogin</key>
 	<true/>
 	<key>quickHyperKeycode</key>
